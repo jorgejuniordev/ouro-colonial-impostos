@@ -4,6 +4,7 @@ Página interativa: ouro do Brasil colônia (cenários históricos) × carga tri
 
 - GitHub (privado): https://github.com/jorgejuniordev/ouro-colonial-impostos
 - Produção: https://ouro-colonial-impostos.vercel.app
+- Feito por [Jorge Souza](https://www.linkedin.com/in/jorgejuniordeveloper/) ([@jorgejuniordev](https://github.com/jorgejuniordev))
 
 ## Rodar
 

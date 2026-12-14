@@ -682,7 +682,20 @@
       align-items: center;
       color: var(--mist);
       font-size: 0.8rem;
-      opacity: 0.75;
+      opacity: 0.9;
+    }
+    .footer a {
+      color: var(--gold);
+      text-decoration: none;
+      border-bottom: 1px solid color-mix(in srgb, var(--gold) 35%, transparent);
+    }
+    .footer a:hover {
+      border-bottom-color: var(--gold);
+    }
+    .footer-credit {
+      display: flex;
+      flex-direction: column;
+      gap: 0.2rem;
     }
     .share {
       appearance: none;
@@ -957,7 +970,15 @@
     </section>
 
     <footer class="footer">
-      <div>Ouro & Imposto · dados públicos · use e compartilhe</div>
+      <div class="footer-credit">
+        <div>Ouro & Imposto · dados públicos · use e compartilhe</div>
+        <div>
+          Feito por
+          <a href="https://www.linkedin.com/in/jorgejuniordeveloper/" target="_blank" rel="noopener noreferrer">Jorge Souza</a>
+          ·
+          <a href="https://github.com/jorgejuniordev" target="_blank" rel="noopener noreferrer">@jorgejuniordev</a>
+        </div>
+      </div>
       <button type="button" class="share" id="shareBtn">Copiar resumo</button>
     </footer>
   </div>
