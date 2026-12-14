@@ -5,7 +5,8 @@
 - Date drafted: 2026-12-14
 - Updated: 2026-12-14 (arrecadação STN 2025)
 - Page: `/media/jorge/1TB/ouro-colonial-impostos/index.html`
-- First comment: put the public URL when available (local was `http://127.0.0.1:8765`)
+- First comment: https://ouro-colonial-impostos.vercel.app
+- GitHub (private): https://github.com/jorgejuniordev/ouro-colonial-impostos
 - Suggested window: Tue/Wed/Thu 7:30–9:00 local
 - Cover image (preferida): `linkedin/ouro-imposto-linkedin-1080.jpg`
   - **1080 × 1080 px** (1:1) — seguro no feed mobile/desktop
@@ -51,7 +52,7 @@ Se alguma cifra estiver errada, me corrige nos comentários. Prefiro acertar o d
 
 Qual foi a cifra mais absurda que você já viu atribuída ao ouro do Brasil colônia?
 
-P.S. link da página no primeiro comentário.
+P.S. https://ouro-colonial-impostos.vercel.app
 
 ---
 
