@@ -2,6 +2,9 @@
 
 Página interativa: ouro do Brasil colônia (cenários históricos) × carga tributária brasileira atual.
 
+- GitHub (privado): https://github.com/jorgejuniordev/ouro-colonial-impostos
+- Produção: https://ouro-colonial-impostos.vercel.app
+
 ## Rodar
 
 ```bash
